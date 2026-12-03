@@ -1,0 +1,487 @@
+<!DOCTYPE html><html lang="fr" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAMIB-ASSIST — Cockpit Numérique Portable</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b219265ae28e46c0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'status-go': '#166534',
+        'on-status-go': '#FFFFFF',
+        'status-vigilance': '#B45309',
+        'on-status-vigilance': '#FFFFFF',
+        'light-primary': '#9F3D00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C74E00',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#1E293B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2E8F0',
+        'light-on-secondary-container': '#0F172A',
+        'light-tertiary': '#005CAD',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0075D8',
+        'light-on-tertiary-container': '#FEFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-surface-container-highest': '#94A3B8',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#E2E8F0',
+        'light-on-surface-variant': '#334155',
+        'light-outline': '#475569',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#FF8C56',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FF8C56',
+        'dark-on-primary': '#360F00',
+        'dark-primary-container': '#C74E00',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#94A3B8',
+        'dark-on-secondary': '#0F172A',
+        'dark-secondary-container': '#1E293B',
+        'dark-on-secondary-container': '#E2E8F0',
+        'dark-tertiary': '#74ADFF',
+        'dark-on-tertiary': '#001C3B',
+        'dark-tertiary-container': '#004787',
+        'dark-on-tertiary-container': '#EBF1FF',
+        'dark-error': '#FF897D',
+        'dark-on-error': '#410002',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#000000',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#070B12',
+        'dark-surface-dim': '#000000',
+        'dark-surface-bright': '#1E293B',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#0B111D',
+        'dark-surface-container': '#111928',
+        'dark-surface-container-high': '#182235',
+        'dark-surface-container-highest': '#22304A',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#64748B',
+        'dark-outline-variant': '#1E293B',
+        'dark-inverse-surface': '#F8FAFC',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#9F3D00',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Hubot Sans"', 'sans-serif'],
+        'headline': ['"Hubot Sans"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Chivo Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-metric': ['24px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-data': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@500;700&amp;family=Commissioner:wght@500;700&amp;family=Hubot+Sans:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background dark:bg-dark-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col pb-24">
+
+    <!-- Top Mission Bar (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-4 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-2xl" aria-hidden="true">explore</span>
+        <div>
+          <p class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight" data-design-text-token="title-md">NAMIB-ASSIST</p>
+          <p class="font-mono text-mono-data text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-data">J+47/121 · S. LÉVIN</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span id="offline-pill" class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="w-2 h-2 rounded-full bg-status-vigilance"></span>
+          <span class="font-mono text-label-sm tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">3 QG</span>
+        </span>
+        <button id="btn-sim-open" type="button" aria-label="Ouvrir le simulateur de scénarios" class="min-h-[48px] min-w-[48px] px-2.5 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline inline-flex items-center justify-center gap-1 text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">science</span>
+        </button>
+        <button id="btn-theme-toggle" type="button" aria-label="Basculer Plein Soleil ou Nuit OLED" class="min-h-[48px] min-w-[48px] rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline inline-flex items-center justify-center text-light-on-surface dark:text-dark-on-surface">
+          <span id="theme-icon" class="material-symbols-outlined text-xl" aria-hidden="true">wb_sunny</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Cockpit Content -->
+    <main class="flex-1 px-4 pt-4 flex flex-col gap-5">
+
+      <!-- 1. Statut Global & Aide à la Décision -->
+      <section aria-labelledby="decision-title">
+        <div id="decision-banner" class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border-2 border-status-go p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <h1 id="decision-title" class="font-label text-label-sm uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Statut opérationnel</h1>
+            <span id="decision-badge" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-go text-on-status-go">
+              <span id="decision-badge-icon" class="material-symbols-outlined text-sm" aria-hidden="true">check_circle</span>
+              <span id="decision-badge-text" class="font-label text-label-sm" data-design-text-token="label-sm">GO</span>
+            </span>
+          </div>
+          <p id="decision-headline" class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">Sortie autorisée — Fenêtre 06h00–10h30</p>
+          <p id="decision-reason" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Constantes stables (FC 68 bpm, hydratation OK). Pic thermique au sol prévu à 13h00 (+69 °C).
+          </p>
+        </div>
+      </section>
+
+      <!-- 2. Environnement & Météo -->
+      <section aria-labelledby="meteo-title" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 id="meteo-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Environnement &amp; Météo</h2>
+          <span class="font-mono text-mono-data text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-data">Sossusvlei · 10:14</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-4 flex flex-col gap-2">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Temp. Sol</h3>
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-xl" aria-hidden="true">thermostat</span>
+            </header>
+            <p id="val-temp-sol" class="font-mono text-mono-metric tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-metric">+58.2 °C</p>
+            <p class="font-mono text-mono-data text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-data">Max 4j : +70.1 °C</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-4 flex flex-col gap-2">
+            <header class="flex items-center justify-between gap-2">
+              <h3 class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Air / Hygro</h3>
+              <span class="material-symbols-outlined text-light-tertiary dark:text-dark-tertiary text-xl" aria-hidden="true">water_drop</span>
+            </header>
+            <p id="val-temp-air" class="font-mono text-mono-metric tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-metric">+36.4 °C</p>
+            <p id="val-hygro" class="font-mono text-mono-data text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-data">Hygro 11% · Vent 18 km/h</p>
+          </article>
+        </div>
+
+        <!-- Prévisions 4 jours -->
+        <div class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Tendance 4 jours</span>
+            <span id="storm-tag" class="shrink-0 whitespace-nowrap px-2.5 py-0.5 rounded-full bg-status-go text-on-status-go font-label text-label-sm" data-design-text-token="label-sm">Ciel dégagé</span>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-center">
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">J+47</span>
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-lg mx-auto" aria-hidden="true">wb_sunny</span>
+              <span class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">42°/9°</span>
+            </div>
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">J+48</span>
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-lg mx-auto" aria-hidden="true">wb_sunny</span>
+              <span class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">45°/11°</span>
+            </div>
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">J+49</span>
+              <span class="material-symbols-outlined text-status-vigilance text-lg mx-auto" aria-hidden="true">air</span>
+              <span class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">44°/12°</span>
+            </div>
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2 flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">J+50</span>
+              <span class="material-symbols-outlined text-light-tertiary dark:text-dark-tertiary text-lg mx-auto" aria-hidden="true">thunderstorm</span>
+              <span class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">38°/10°</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Navigation GPS Hors-Ligne -->
+      <section aria-labelledby="gps-title" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 id="gps-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Carte GPS Hors-Ligne</h2>
+          <span class="font-mono text-mono-data text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-data">24°44&#39;S 15°22&#39;E</span>
+        </div>
+
+        <div class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-4 flex flex-col gap-3">
+          <!-- Tactical Vector Map SVG -->
+          <div class="rounded-DEFAULT bg-dark-background border border-dark-outline-variant p-3 relative overflow-hidden">
+            <svg viewBox="0 0 320 140" class="w-full h-36" role="img" aria-label="Carte tactique du camp de base, itinéraire de raid et hélisurface">
+              <!-- Topo contour lines -->
+              <path d="M10 110 Q90 80 170 105 T310 90" fill="none" stroke="#1E293B" stroke-width="1.5"></path>
+              <path d="M10 70 Q110 40 200 65 T310 50" fill="none" stroke="#1E293B" stroke-width="1.5"></path>
+              <path d="M10 30 Q100 15 190 35 T310 20" fill="none" stroke="#1E293B" stroke-width="1"></path>
+              <!-- Raid route -->
+              <path d="M55 100 L145 72 L245 42" fill="none" stroke="#FF8C56" stroke-width="2.5" stroke-dasharray="6 4"></path>
+              <!-- Camp de base -->
+              <circle cx="55" cy="100" r="7" fill="#166534" stroke="#FFFFFF" stroke-width="2"></circle>
+              <text x="42" y="122" fill="#F8FAFC" font-size="10" font-family="Chivo Mono">CAMP (1.4 km)</text>
+              <!-- Position actuelle -->
+              <circle cx="145" cy="72" r="8" fill="#FF8C56" stroke="#FFFFFF" stroke-width="2"></circle>
+              <text x="120" y="57" fill="#FF8C56" font-size="10" font-family="Chivo Mono" font-weight="bold">VOUS · QrX16</text>
+              <!-- Hélisurface -->
+              <rect x="237" y="34" width="16" height="16" rx="3" fill="#005CAD" stroke="#FFFFFF" stroke-width="1.5"></rect>
+              <text x="242" y="46" fill="#FFFFFF" font-size="10" font-family="Chivo Mono" font-weight="bold">H</text>
+              <text x="210" y="65" fill="#74ADFF" font-size="10" font-family="Chivo Mono">HÉLI (3.8 km)</text>
+            </svg>
+          </div>
+          <div class="grid grid-cols-3 gap-2 text-center">
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2">
+              <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Camp</p>
+              <p class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">1.42 km</p>
+            </div>
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2">
+              <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Hélisurface</p>
+              <p class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">3.85 km</p>
+            </div>
+            <div class="rounded-sm bg-light-surface-container dark:bg-dark-surface-container p-2">
+              <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Cap retour</p>
+              <p class="font-mono text-mono-data tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-data">248° WSW</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Robots Connectés (QrX16 & CH2019) -->
+      <section aria-labelledby="robots-title" class="flex flex-col gap-3">
+        <h2 id="robots-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Robots Connectés</h2>
+
+        <!-- QrX16 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-4 flex flex-col gap-4">
+          <header class="flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">QrX16 — Mule 4x4 Tropicalisée</h3>
+              <p id="qrx16-meta" class="font-mono text-mono-data tabular-nums text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-data">BAT 78% · DIST 42 m · UWB OK</p>
+            </div>
+            <span class="material-symbols-outlined text-light-tertiary dark:text-dark-tertiary text-2xl" aria-hidden="true">smart_toy</span>
+          </header>
+          <footer class="grid grid-cols-2 gap-3">
+            <button id="btn-qrx16-follow" type="button" class="min-h-[56px] px-3 rounded-DEFAULT bg-light-tertiary text-light-on-tertiary dark:bg-dark-tertiary dark:text-dark-on-tertiary font-label text-label-lg inline-flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">follow_the_signs</span>
+              <span id="qrx16-follow-label" data-design-text-token="label-lg">Suivi : ON</span>
+            </button>
+            <button id="btn-qrx16-evac" type="button" class="min-h-[56px] px-3 rounded-DEFAULT bg-light-error text-light-on-error dark:bg-dark-error dark:text-dark-on-error font-label text-label-lg inline-flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">emergency</span>
+              <span data-design-text-token="label-lg">Évacuation</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- CH2019 -->
+        <article id="ch2019-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-4 flex items-center justify-between gap-3">
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">CH2019 — Sentinelle Camp</h3>
+              <span id="ch2019-badge" class="inline-flex items-center px-2 py-0.5 rounded-full bg-status-go text-on-status-go font-label text-label-sm" data-design-text-token="label-sm">RONDE OK</span>
+            </div>
+            <p id="ch2019-detail" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Périmètre 50 m sécurisé · Aucune intrusion thermique.</p>
+          </div>
+          <span class="material-symbols-outlined text-light-tertiary dark:text-dark-tertiary text-2xl" aria-hidden="true">radar</span>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (4 Tabs, 64px height, Shell Parity) -->
+    <nav aria-label="Navigation principale" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="grid grid-cols-4">
+        <a href="../cockpit-accueil/CockpitAccueil.html" aria-current="page" class="min-h-[64px] flex flex-col items-center justify-center gap-1 text-light-primary dark:text-dark-primary border-t-2 border-light-primary dark:border-dark-primary">
+          <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Cockpit</span>
+        </a>
+        <a href="../checklist-sortie/ChecklistSortie.html" class="min-h-[64px] flex flex-col items-center justify-center gap-1 text-light-on-surface-variant dark:text-dark-on-surface-variant border-t-2 border-transparent">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">checklist</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Paquetage</span>
+        </a>
+        <a href="../protocoles-maintenance/ProtocolesMaintenance.html" class="min-h-[64px] flex flex-col items-center justify-center gap-1 text-light-on-surface-variant dark:text-dark-on-surface-variant border-t-2 border-transparent">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">biotech</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Protocoles</span>
+        </a>
+        <a href="../tele-assistance-qg/TeleAssistanceQG.html" class="min-h-[64px] flex flex-col items-center justify-center gap-1 text-light-on-surface-variant dark:text-dark-on-surface-variant border-t-2 border-transparent">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">satellite_alt</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Star Cmd</span>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Multimodal Critical Alert Full-Screen Overlay -->
+    <div id="critical-overlay" class="hidden fixed inset-0 z-50 bg-light-error text-light-on-error p-6 flex flex-col justify-between">
+      <div class="flex items-center justify-between">
+        <span class="font-mono text-mono-data uppercase tracking-wider" data-design-text-token="mono-data">ALERTE CRITIQUE MULTIMODALE</span>
+        <span class="material-symbols-outlined text-3xl" aria-hidden="true">notifications_active</span>
+      </div>
+      <div class="flex flex-col gap-4 my-auto">
+        <h2 id="alert-modal-title" class="font-headline text-display-lg-mobile" data-design-text-token="display-lg-mobile">INTRUSION SERPENT — CH2019</h2>
+        <p id="alert-modal-body" class="font-body text-title-md" data-design-text-token="title-md">
+          Vipère à cornes détectée à 6 m de la tente (secteur Nord-Est). Vibration + alarme sonore actives.
+        </p>
+      </div>
+      <button id="btn-ack-alert" type="button" class="min-h-[64px] w-full rounded-DEFAULT bg-light-surface text-light-on-surface font-label text-label-lg inline-flex items-center justify-center gap-2">
+        <span class="material-symbols-outlined text-2xl" aria-hidden="true">done_all</span>
+        <span data-design-text-token="label-lg">Acquitter l&#39;alerte</span>
+      </button>
+    </div>
+
+    <!-- Scenario Simulator Drawer -->
+    <div id="sim-drawer" class="hidden fixed inset-0 z-40 bg-dark-scrim/80 flex items-end justify-center">
+      <div class="w-full max-w-md rounded-t-xl bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline dark:border-dark-outline p-5 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Simulateur de Scénarios</h2>
+          <button id="btn-sim-close" type="button" aria-label="Fermer le simulateur" class="min-h-[48px] min-w-[48px] rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container inline-flex items-center justify-center text-light-on-surface dark:text-dark-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <button data-scenario="1" type="button" class="sim-btn min-h-[56px] px-4 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-left font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">1. Conditions nominales au camp</button>
+        <button data-scenario="2" type="button" class="sim-btn min-h-[56px] px-4 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-left font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">2. Alerte intrusion serpent (CH2019)</button>
+        <button data-scenario="3" type="button" class="sim-btn min-h-[56px] px-4 rounded-DEFAULT bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-left font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">3. Risque coup de chaleur (Raid 4j)</button>
+        <button data-scenario="4" type="button" class="sim-btn min-h-[56px] px-4 rounded-DEFAULT bg-light-error-container text-light-on-error-container dark:bg-dark-error-container dark:text-dark-on-error-container border border-light-error dark:border-dark-error text-left font-label text-label-lg">4. Perte de vigilance + Appel QrX16</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function() {
+      const html = document.documentElement;
+      const themeBtn = document.getElementById('btn-theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const simDrawer = document.getElementById('sim-drawer');
+      const criticalOverlay = document.getElementById('critical-overlay');
+
+      try {
+        if (localStorage.getItem('namib_theme') === 'light') {
+          html.classList.remove('dark');
+          themeIcon.textContent = 'dark_mode';
+        }
+      } catch (e) {}
+
+      themeBtn.addEventListener('click', () => {
+        const isDark = html.classList.toggle('dark');
+        themeIcon.textContent = isDark ? 'wb_sunny' : 'dark_mode';
+        try { localStorage.setItem('namib_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      document.getElementById('btn-sim-open').addEventListener('click', () => simDrawer.classList.remove('hidden'));
+      document.getElementById('btn-sim-close').addEventListener('click', () => simDrawer.classList.add('hidden'));
+
+      function triggerAlarm(title, body) {
+        document.getElementById('alert-modal-title').textContent = title;
+        document.getElementById('alert-modal-body').textContent = body;
+        criticalOverlay.classList.remove('hidden');
+        try { if (navigator.vibrate) navigator.vibrate([300, 100, 300]); } catch (e) {}
+      }
+
+      document.getElementById('btn-ack-alert').addEventListener('click', () => {
+        criticalOverlay.classList.add('hidden');
+      });
+
+      let followOn = true;
+      document.getElementById('btn-qrx16-follow').addEventListener('click', () => {
+        followOn = !followOn;
+        document.getElementById('qrx16-follow-label').textContent = followOn ? 'Suivi : ON' : 'Suivi : PAUSE';
+      });
+
+      document.getElementById('btn-qrx16-evac').addEventListener('click', () => {
+        triggerAlarm('ÉVACUATION QrX16 ENGAGÉE', 'QrX16 verrouille le cap retour vers le Camp de Base (1.42 km). Trajectoire d\'urgence active.');
+      });
+
+      document.querySelectorAll('.sim-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const s = btn.getAttribute('data-scenario');
+          simDrawer.classList.add('hidden');
+          const badge = document.getElementById('decision-badge');
+          const badgeText = document.getElementById('decision-badge-text');
+          const banner = document.getElementById('decision-banner');
+          const headline = document.getElementById('decision-headline');
+          const reason = document.getElementById('decision-reason');
+
+          if (s === '1') {
+            banner.className = 'rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border-2 border-status-go p-4 flex flex-col gap-3';
+            badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-go text-on-status-go';
+            badgeText.textContent = 'GO';
+            headline.textContent = 'Sortie autorisée — Fenêtre 06h00–10h30';
+            reason.textContent = 'Constantes stables (FC 68 bpm, hydratation OK). Pic thermique au sol prévu à 13h00 (+69 °C).';
+            document.getElementById('val-temp-sol').textContent = '+58.2 °C';
+            document.getElementById('val-temp-air').textContent = '+36.4 °C';
+            document.getElementById('ch2019-badge').textContent = 'RONDE OK';
+            document.getElementById('ch2019-detail').textContent = 'Périmètre 50 m sécurisé · Aucune intrusion thermique.';
+          } else if (s === '2') {
+            document.getElementById('ch2019-badge').textContent = 'INTRUSION';
+            document.getElementById('ch2019-detail').textContent = 'Signature thermique ophidienne détectée à 6 m secteur Nord-Est.';
+            triggerAlarm('INTRUSION SERPENT — CH2019', 'CH2019 signale une vipère à cornes à 6 m de l\'abri. Répulsif ultrasonique activé.');
+          } else if (s === '3') {
+            banner.className = 'rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border-2 border-light-error dark:border-dark-error p-4 flex flex-col gap-3';
+            badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-error text-light-on-error dark:bg-dark-error dark:text-dark-on-error';
+            badgeText.textContent = 'REPORT CONSEILLÉ';
+            headline.textContent = 'Risque coup de chaleur — Raid 4j suspendu';
+            reason.textContent = 'Sol +70.4 °C, air +47.8 °C, hygro 6%, fatigue cognitive élevée. Départ déconseillé avant 17h30.';
+            document.getElementById('val-temp-sol').textContent = '+70.4 °C';
+            document.getElementById('val-temp-air').textContent = '+47.8 °C';
+          } else if (s === '4') {
+            triggerAlarm('IMMOBILITÉ PROLONGÉE — ALERTE QG', 'Aucune micro-activité depuis 12 min. Télé-assistance Star Command déclenchée et QrX16 rappelé sur votre position.');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

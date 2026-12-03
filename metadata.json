@@ -1,0 +1,6 @@
+{
+  "name": "NAMIB-ASSIST",
+  "description": "Cockpit numérique portable d'aide à la décision, préparation de sortie, protocoles scientifiques et télé-assistance Star Command.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
